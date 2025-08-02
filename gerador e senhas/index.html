@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password generator</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="front.js" defer></script>
+
+</head>
+<body>
+     <div class="container">
+    <h1>Password generator</h1>
+
+    <label for="tamanho">Tamanho (8 a 12):</label>
+    <input type="number" id="tamanho" min="8" max="12" value="10">
+
+    <label>
+      <input type="checkbox" id="simbolos"> Incluir símbolos
+    </label>
+
+    <button onclick="gerarSenha()">Gerar Senha</button>
+
+    <div id="resultado"></div>
+  </div>
+
+    
+    <footer>
+  <p>&copy; 2025 - Desenvolvido por Ícaro Assis | Password generator</p>
+</footer>
+
+</body>
+  
+</body>
+</html>
